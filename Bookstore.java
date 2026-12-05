@@ -1,4 +1,4 @@
-// ACT9_ARIOLA_ASINAS_BALAJADIA_BERNABE
+// ACT10_ARIOLA_ASINAS_BALAJADIA_BERNABE
 
 import java.awt.*;
 import java.awt.event.*;
